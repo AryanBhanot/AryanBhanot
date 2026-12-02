@@ -1,6 +1,8 @@
-## Hi there!
+## Hi, I'm Aryan
 
-I like to draw, play and create
+Python, SQL, backend APIs and machine learning.
+
+I like to draw, play and create.
 
 <!--
 **AryanBhanot/AryanBhanot** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
